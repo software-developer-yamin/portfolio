@@ -1,13 +1,33 @@
 import { Icons } from "@/components/icons";
 import { HomeIcon } from "lucide-react";
-import { ReactLight } from "@/components/ui/svgs/reactLight";
-import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
-import { Typescript } from "@/components/ui/svgs/typescript";
-import { Nodejs } from "@/components/ui/svgs/nodejs";
-import { Python } from "@/components/ui/svgs/python";
-import { Postgresql } from "@/components/ui/svgs/postgresql";
-import { Docker } from "@/components/ui/svgs/docker";
-import { Kubernetes } from "@/components/ui/svgs/kubernetes";
+import { FaAws, FaDatabase, FaMagnifyingGlass } from "react-icons/fa6";
+import {
+  SiDjango,
+  SiDocker,
+  SiFastapi,
+  SiGooglecloud,
+  SiGraphql,
+  SiJavascript,
+  SiKubernetes,
+  SiLangchain,
+  SiLanggraph,
+  SiModelcontextprotocol,
+  SiMongodb,
+  SiNestjs,
+  SiNextdotjs,
+  SiNodedotjs,
+  SiNuxt,
+  SiPostgresql,
+  SiPython,
+  SiQdrant,
+  SiReact,
+  SiRedis,
+  SiRust,
+  SiTailwindcss,
+  SiTerraform,
+  SiTypescript,
+  SiVuedotjs,
+} from "react-icons/si";
 
 type Work = {
   company: string;
@@ -40,8 +60,8 @@ type Project = {
 };
 
 const work: Work[] = [
-  { company: "SmartechEdge", location: "Bangladesh", title: "Software Engineer", start: "Apr 2026", end: "Present", description: "Develop enterprise-grade full-stack applications. Design and implement scalable REST APIs, secure backend services, and efficient database solutions. Build high-performance, responsive web applications. Integrate AI-powered features, automation workflows, and third-party services. Collaborate with cross-functional teams from system design to production deployment using modern DevOps practices." },
-  { company: "Shothik AI", location: "Bangladesh", title: "Software Engineer", start: "Jun 2024", end: "Mar 2026", description: "Designed and deployed AI-powered production systems using Python, Django, and Django REST Framework. Built and maintained Lasa AI and AI Document Digitization. Implemented scalable REST APIs, AI workflows, and backend optimizations. Delivered Gen-AI features for content generation, summarization, translation, and research automation." },
+  { company: "SmartechEdge", location: "Bangladesh", title: "Software Engineer", start: "Apr 2026", end: "Present", description: "I build enterprise full-stack applications: scalable REST APIs, secure backend services, efficient databases and fast, responsive web apps. I also add AI features, automation and third-party integrations, and work with cross-functional teams from system design through production deployment." },
+  { company: "Shothik AI", location: "Bangladesh", title: "Software Engineer", start: "Jun 2024", end: "Mar 2026", description: "Built and maintained Lasa AI and AI Document Digitization. Designed and deployed AI production systems in Python, Django and Django REST Framework, including scalable REST APIs, AI workflows and backend optimizations. Shipped generative AI features for content generation, summarization, translation and research automation." },
   { company: "Revo Interactive", location: "Bangladesh", title: "Part-Time Software Engineer", start: "Dec 2024", end: "Jan 2025", description: "Built responsive Next.js interfaces and improved application performance. Collaborated with the team under short delivery timelines." },
   { company: "Shatez Inc", location: "Canada", title: "Software Engineer", start: "Sep 2023", end: "Apr 2024", description: "Led development of scalable data platforms using Next.js, Node.js, TypeScript, and PostgreSQL. Optimized database queries, indexing, and caching. Developed serverless backend services using Supabase." },
   { company: "Vicdigit Technologies", location: "India", title: "Software Engineer", start: "2022", end: "2023", description: "Delivered web and mobile applications using Nuxt.js, Vue.js, and React Native. Built salon management platforms and optimized SSR performance." },
@@ -55,12 +75,12 @@ const education: Education[] = [
 
 const projects: Project[] = [
   { title: "Lasa AI", description: "AI-powered assistant platform using LLMs." },
-  { title: "AI Document Digitization", description: "Enterprise OCR and AI document processing platform." },
+  { title: "AI Document Digitization", description: "Enterprise OCR and AI document processing platform.", href: "https://doc-digitization.shothik.ai/", links: [{ type: "Live", href: "https://doc-digitization.shothik.ai/", icon: <Icons.globe className="size-3" /> }], image: "/projects/ai-document-digitization.jpg" },
   { title: "Shothik AI", description: "AI-powered educational and productivity platform." },
   { title: "Shatez Platform", description: "Enterprise marketplace platform." },
   { title: "Doclyze AI", description: "AI-powered document analysis platform." },
   { title: "Bhasha Udbodhan", description: "Digital language learning platform." },
-  { title: "Salonnz", description: "Cross-platform salon management application." },
+  { title: "Salonnz", description: "Cross-platform salon management application.", href: "https://play.google.com/store/apps/details?id=com.salonzz.admin.app&hl=en_US", links: [{ type: "Android", href: "https://play.google.com/store/apps/details?id=com.salonzz.admin.app&hl=en_US", icon: <Icons.globe className="size-3" /> }], image: "/projects/salonnz.jpg" },
   { title: "EHS Prints", description: "Printing e-commerce platform." },
   { title: "Live Transcribe", description: "AI-powered speech-to-text platform." },
   { title: "Netlynxs", description: "Cross-platform healthcare application." },
@@ -79,40 +99,40 @@ export const DATA = {
   location: "Narayanganj, Bangladesh",
   locationLink: "https://www.google.com/maps/place/narayanganj",
   description:
-    "Full-stack software engineer. I build web, mobile and AI-powered platforms that scale.",
+    "Full-stack software engineer. I build web, mobile and AI products, from the interface to the cloud.",
   summary:
-    "I'm a full-stack software engineer with more than 3 years of professional experience in frontend, backend, cloud and Gen-AI systems. I build production applications and care about clean code, modern architecture and performance. I've worked in startups and in remote international teams. I speak Bengali (native), English (professional), and conversational Hindi and Urdu.",
+    "I've spent more than 3 years building software across frontend, backend, cloud and generative AI. I've worked in startups and remote international teams, shipping production applications with clean code, modern architecture and an eye on performance.",
   avatarUrl: "/me.jpg",
   skills: [
-    { name: "TypeScript", icon: Typescript },
-    { name: "JavaScript", icon: undefined },
-    { name: "Python", icon: Python },
-    { name: "Rust", icon: undefined },
-    { name: "SQL", icon: undefined },
-    { name: "React", icon: ReactLight },
-    { name: "Next.js", icon: NextjsIconDark },
-    { name: "Vue.js", icon: undefined },
-    { name: "Nuxt.js", icon: undefined },
-    { name: "Tailwind CSS", icon: undefined },
-    { name: "React Native", icon: undefined },
-    { name: "Node.js", icon: Nodejs },
-    { name: "NestJS", icon: undefined },
-    { name: "Django", icon: undefined },
-    { name: "FastAPI", icon: undefined },
-    { name: "GraphQL", icon: undefined },
-    { name: "PostgreSQL", icon: Postgresql },
-    { name: "MongoDB", icon: undefined },
-    { name: "Redis", icon: undefined },
-    { name: "Qdrant", icon: undefined },
-    { name: "LangChain", icon: undefined },
-    { name: "LangGraph", icon: undefined },
-    { name: "RAG", icon: undefined },
-    { name: "MCP", icon: undefined },
-    { name: "AWS", icon: undefined },
-    { name: "GCP", icon: undefined },
-    { name: "Docker", icon: Docker },
-    { name: "Kubernetes", icon: Kubernetes },
-    { name: "Terraform", icon: undefined },
+    { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
+    { name: "JavaScript", icon: SiJavascript, color: "#E8B900" },
+    { name: "Python", icon: SiPython, color: "#3776AB" },
+    { name: "Rust", icon: SiRust },
+    { name: "SQL", icon: FaDatabase },
+    { name: "React", icon: SiReact, color: "#149ECA" },
+    { name: "Next.js", icon: SiNextdotjs },
+    { name: "Vue.js", icon: SiVuedotjs, color: "#42B883" },
+    { name: "Nuxt.js", icon: SiNuxt, color: "#00C16A" },
+    { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
+    { name: "React Native", icon: SiReact, color: "#149ECA" },
+    { name: "Node.js", icon: SiNodedotjs, color: "#5FA04E" },
+    { name: "NestJS", icon: SiNestjs, color: "#E0234E" },
+    { name: "Django", icon: SiDjango },
+    { name: "FastAPI", icon: SiFastapi, color: "#009688" },
+    { name: "GraphQL", icon: SiGraphql, color: "#E10098" },
+    { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
+    { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
+    { name: "Redis", icon: SiRedis, color: "#FF4438" },
+    { name: "Qdrant", icon: SiQdrant, color: "#DC244C" },
+    { name: "LangChain", icon: SiLangchain },
+    { name: "LangGraph", icon: SiLanggraph },
+    { name: "RAG", icon: FaMagnifyingGlass },
+    { name: "MCP", icon: SiModelcontextprotocol },
+    { name: "AWS", icon: FaAws, color: "#FF9900" },
+    { name: "GCP", icon: SiGooglecloud, color: "#4285F4" },
+    { name: "Docker", icon: SiDocker, color: "#2496ED" },
+    { name: "Kubernetes", icon: SiKubernetes, color: "#326CE5" },
+    { name: "Terraform", icon: SiTerraform, color: "#844FBA" },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },

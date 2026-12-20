@@ -24,14 +24,14 @@ export default function ContactSection() {
           Get in Touch
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance">
-          Want to chat? Just{" "}
+          Have a role or a project in mind?{" "}
           <Link
             href={DATA.contact.social.email.url}
             className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
           >
-            send me an email
+            Send me an email
           </Link>{" "}
-          and I&apos;ll respond as soon as I can.
+          and I&apos;ll reply as soon as I can.
         </p>
       </div>
     </div>
