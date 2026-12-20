@@ -29,8 +29,8 @@ interface Props {
   title: string;
   href?: string;
   description: string;
-  dates: string;
-  tags: readonly string[];
+  dates?: string;
+  tags?: readonly string[];
   link?: string;
   image?: string;
   video?: string;
@@ -61,6 +61,7 @@ export function ProjectCard({
         className
       )}
     >
+      {(video || image) && (
       <div className="relative shrink-0">
         <Link
           href={href || "#"}
@@ -105,12 +106,14 @@ export function ProjectCard({
           </div>
         )}
       </div>
+      )}
       <div className="p-6 flex flex-col gap-3 flex-1">
         <div className="flex items-start justify-between gap-2">
           <div className="flex flex-col gap-1">
             <h3 className="font-semibold">{title}</h3>
             <time className="text-xs text-muted-foreground">{dates}</time>
           </div>
+          {href && (
           <Link
             href={href || "#"}
             target="_blank"
@@ -120,6 +123,7 @@ export function ProjectCard({
           >
             <ArrowUpRight className="h-4 w-4" aria-hidden />
           </Link>
+          )}
         </div>
         <div className="text-xs flex-1 prose max-w-full text-pretty font-sans leading-relaxed text-muted-foreground dark:prose-invert">
           <Markdown>{description}</Markdown>
