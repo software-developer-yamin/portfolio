@@ -1,5 +1,5 @@
 import { Icons } from "@/components/icons";
-import { HomeIcon } from "lucide-react";
+import { Download, HomeIcon } from "lucide-react";
 import { FaAws, FaDatabase, FaMagnifyingGlass } from "react-icons/fa6";
 import {
   SiDjango,
@@ -150,6 +150,12 @@ export const DATA = {
         name: "LinkedIn",
         url: "https://www.linkedin.com/in/developeryamin",
         icon: Icons.linkedin,
+        navbar: true,
+      },
+      resume: {
+        name: "Download resume",
+        url: "/Yamin_Resume.pdf",
+        icon: Download,
         navbar: true,
       },
       email: {
